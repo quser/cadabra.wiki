@@ -29,3 +29,5 @@
 - Личный терапевт в пакет не входит, но в команде есть парочка с образованием (и активной практикой).
 
 ## писать на <imtheone@cadabra.systems>
+
+[PDF](https://www.dropbox.com/s/qy22hbsaxuh5ztg/june_dev.pdf?dl=0)
